@@ -1,0 +1,53 @@
+[
+  {
+    "id": "spar",
+    "name": "SPAR",
+    "role": "Администратор / кассир-консультант",
+    "kind": "Вакансия до 31.12.2026",
+    "contacts": {
+      "site": "https://spar.selfrecruit.ge/"
+    }
+  },
+  {
+    "id": "goodwill",
+    "name": "Goodwill",
+    "role": "Кассир / сотрудник магазина",
+    "kind": "Вакансия кассира до 12.01.2027; требуется грузинский",
+    "contacts": {
+      "email": "info@goodwill.ge",
+      "phone": "+995577300307",
+      "site": "https://www.hr.ge/en/announcement/506452/cashier-batumi"
+    }
+  },
+  {
+    "id": "tursa",
+    "name": "Tursa Market",
+    "role": "Администратор / продавец / товаровед",
+    "kind": "Инициативный отклик",
+    "contacts": {
+      "email": "info@tursamarket.ge",
+      "phone": "+995322350891",
+      "site": "https://www.tursamarket.ge/en/about"
+    }
+  },
+  {
+    "id": "carrefour",
+    "name": "Carrefour",
+    "role": "Администратор / кассир / сотрудник зала",
+    "kind": "Инициативный отклик",
+    "contacts": {
+      "email": "recruitment-geo@maf.ae",
+      "site": "https://job.tl/maghaziis-supervaizori-carrefour-georgia-489409"
+    }
+  },
+  {
+    "id": "nikora",
+    "name": "Nikora",
+    "role": "Продавец / товаровед / оператор",
+    "kind": "Инициативный отклик",
+    "contacts": {
+      "phone": "+995322303333",
+      "site": "https://nikorasupermarket.ge"
+    }
+  }
+]
